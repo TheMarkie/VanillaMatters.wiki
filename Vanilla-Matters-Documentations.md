@@ -38,8 +38,8 @@ All Vanilla Matters exclusive properties come with the "**VM_**" prefix for iden
 
 ### ChargedPickup
 - **bQuiet**: Decides if the LoopSound is added to Ambient, does not mute activation/deactivation sound.
-- **bDraining**: Decides if the charged pickup drains over time like in vanilla. If it doesn't drain, use a different formula for charge calculation.
-*Note:* Draining rate is modified to represent duration better. 10 points of charge is 1 second.
+- **bDraining**: Decides if the charged pickup drains over time like in vanilla. If it doesn't drain, use a different formula for charge calculation.  
+*Note:* Draining rate is modified to represent duration better. 10 points of charge is 1 second.  
 *Draining charge formula:* Charge * ( 2 - SkillEnviron level value ).  
 *Non-draining charge formula:* Charge / SkillEnviron level value. Currently used and intended only for Ballistic Armor.
 - **DamageResistance**: Holds the damage resistance value. Does not do anything on its own, requires specific code in DeusExPlayer's DXReduceDamage function to have any use. Currently used for Ballistic Armor and Hazmat Suit.
