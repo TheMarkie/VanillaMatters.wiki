@@ -1,1 +1,2 @@
 # [Setting up Deus Ex for modding](https://github.com/TheMarkie/VanillaMatters/wiki/Setting-Up-Deus-Ex-for-modding)
+# [Vanilla Matters Documentations](https://github.com/TheMarkie/VanillaMatters/wiki/Vanilla-Matters-Documentations)
