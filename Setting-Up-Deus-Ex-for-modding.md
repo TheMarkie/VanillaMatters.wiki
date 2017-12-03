@@ -6,7 +6,7 @@ A good text editor like [Sublime Text 3](https://www.sublimetext.com/3) (which I
 
 ## Installation
 1. Install the Deus Ex SDK. It will also prompt you to install ConEdit, get it just in case.
-- If you only want to check out or play around with Vanilla Matters, you're set here, continue in the readme.
+- If you only want to check out or play around with Vanilla Matters, skip to Utilities, grab the two scripts and continue in the readme.
 2. Open the UnrealEd you just installed. On the rightmost column, select "Classes" from the dropdown menu at the top.
 3. You should now have a look at all the classes, at the bottom of the column is a set of buttons, click "Export All".
 4. The editor should freeze for a little bit, after that you're done. Congratulations, you're now set for modding.
