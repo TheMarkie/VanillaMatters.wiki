@@ -43,3 +43,10 @@ All Vanilla Matters exclusive properties come with the "**VM_**" prefix for iden
 *Draining charge formula:* Charge * ( 2 - SkillEnviron level value ).  
 *Non-draining charge formula:* Charge / SkillEnviron level value. Currently used and intended only for Ballistic Armor.
 - **DamageResistance**: Holds the damage resistance value. Does not do anything on its own, requires specific code in DeusExPlayer's DXReduceDamage function to have any use. Currently used for Ballistic Armor and Hazmat Suit.
+
+## Vanilla Matters Side Branch Properties
+This branch inherits all properties from the main branch unless stated otherwise.
+### AutoTurret
+- **panAngle**: Partially decides the panning speed and cone of the turret.
+- **panPeriod**: Partially decides the total time it takes to pan from one side to another and back.
+- **panBeepDelay**: The interval between beeps.
