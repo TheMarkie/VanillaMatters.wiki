@@ -23,7 +23,7 @@ This simple batch script automates the compilation process, it renames the curre
 ```
 @echo off
 
-set deusexpath="<Path to your Deus Ex folder>"
+set deusexpath="<Path to your Deus Ex\System folder>"
 set modname="<Your mod folder's name>"
 
 cd %deusexpath%
@@ -51,7 +51,7 @@ This script renames the Deusex.u file in System, then moves your Deusex.u file f
 ```
 @echo off
 
-set deusexpath="<Path to your Deus Ex folder>"
+set deusexpath="<Path to your Deus Ex\System folder>"
 set modname="<Your mod folder's name>"
 
 cd %deusexpath%
