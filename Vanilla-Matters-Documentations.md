@@ -27,6 +27,10 @@ All Vanilla Matters exclusive properties come with the "**VM_**" prefix for iden
 ### DeusExAmmo
 - **IgnitesOnHit**: Decides if this ammo sets people on fire. The value is to set at which weapon skill level the ammo starts to do it. 0 is untrained, 1 is trained, etc.
 
+### DeusExProjectile
+- **bOverridesDamage**: If true then this projectile's damage property will override whatever weapon it's shot from, and be displayed on the weapon info window.
+- **bBreaksGlass**: Breaks through glass windows (movers that are BreakableGlass) if true.
+
 ### AugmentationManager
 - **energyMult**: The base energy mult for energy draining rate. Defaults to 100%. Is later modified by AugPower (Power Circulator).
 
