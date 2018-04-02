@@ -37,6 +37,16 @@ All Vanilla Matters exclusive properties come with the "**VM_**" prefix for iden
 ### Augmentation
 - **EnergyRateAddition[4]**: The energy rate in addition to the base rate. Added flat. Has 4 slots for 4 aug levels.
 
+### Specific Augs
+## AugDefense
+- **defenseBaseCost**: The detonation cost that scales with distance. By base it means the cost will be for a distance equal to the maximum range of the first level.
+- **defenseWeaponBaseDelay**: The delay before a weapon detonation that scales with distance. By base it means the same as above.
+- **defenseWeaponDamageMult**: The multiplier for the damage that a weapon detonation does.
+*Note:* Weapon detonation damage formula: Number of rounds in clip * Damage of each shot (HitDamage) * Number of shots/pellets each round has * Damage multiplier.
+## AugMuscle
+- **muscleCost**: Since AugMuscle does not have a stable cost, this property basically holds the base cost that scales with weight and powerthrow.
+*Note:* Energy rate formula: ( Decoration's Mass / 50 ) * muscleCost. Powerthrow cost is basically that number.
+
 ### Skill
 - **SwimmingLevelValues[4]**: SkillSwimming is removed so this is how we hold the swimming skill level values.
 
