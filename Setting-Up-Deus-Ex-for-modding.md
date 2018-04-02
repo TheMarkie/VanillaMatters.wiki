@@ -2,7 +2,7 @@ _This guide includes the basics you need to start modding Deus Ex_
 
 ## Preperation
 [Deus Ex SDK](http://www.moddb.com/games/deus-ex/downloads/sdk-v1112fm)  
-A good text editor like [Sublime Text 3](https://www.sublimetext.com/3) (which I use)
+A good text editor like [Visual Studio Code](https://code.visualstudio.com/) (which I use)
 
 ## Installation
 1. Install the Deus Ex SDK. It will also prompt you to install ConEdit, get it just in case.
@@ -69,9 +69,22 @@ if exist "Deusex_old.u" (
 )
 ```
 
-### 3. Sublime Text Unrealscript Syntax-Highlighting:
-Even though it's not made for the old Unrealscript we're working with, it still works to some extents and eases your coding process.  
-Get it [here](https://github.com/Zinggi/UnrealScriptIDE). Follow the guide there for installation.
+### 3. Visual Studio Code Syntax-Highlighting:
+There's no UnrealScript highlighting for VS Code, however we can get by by using the JavaScript highlighting. Some configurations have to be made though.
+1/ Open VS Code, click File, choose Preferences, choose Settings. It should now open two editing windows for settings.
+2/ Paste this into your user settings (right window), remember if you already a line like that, then just paste the part in the brackets only:
+```
+"files.associations": {
+	"*.uc": "javascript"
+}
+```
+3/ Recommended to have a set up a VS Code workspace. Simply click File, choose "Add Folder to Workspace..." and add the Classes folder, doesn't matter whether the original folder or the directory junction. Finally save that workspace by the line below the "Add Folder..." option.
+4/ Go into the same settings windows, click on the "WORKSPACE SETTINGS" tab at near the top of the right window.
+5/ Paste this in between the "settings" brackets.
+```
+"javascript.validate.enable": false
+```
+# After this, you've finally disabled the javascript validator that triggers error messages all over your .uc files, and you can now use JavaScript highlighting for UnrealScript.
 
 ## Helpful Resources
 ### [Caustic Staff's tutorial compilation](https://www.dx-revision.com/dxtutorials/tack/UnrealScript.htm):  
