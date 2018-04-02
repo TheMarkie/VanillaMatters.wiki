@@ -84,7 +84,7 @@ There's no UnrealScript highlighting for VS Code, however we can get by by using
 ```
 "javascript.validate.enable": false
 ```
-# After this, you've finally disabled the javascript validator that triggers error messages all over your .uc files, and you can now use JavaScript highlighting for UnrealScript.
+After this, you've finally disabled the javascript validator that triggers error messages all over your .uc files, and you can now use JavaScript highlighting for UnrealScript.
 
 ## Helpful Resources
 ### [Caustic Staff's tutorial compilation](https://www.dx-revision.com/dxtutorials/tack/UnrealScript.htm):  
