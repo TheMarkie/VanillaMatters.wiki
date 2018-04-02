@@ -71,16 +71,16 @@ if exist "Deusex_old.u" (
 
 ### 3. Visual Studio Code Syntax-Highlighting:
 There's no UnrealScript highlighting for VS Code, however we can get by by using the JavaScript highlighting. Some configurations have to be made though.
-1/ Open VS Code, click File, choose Preferences, choose Settings. It should now open two editing windows for settings.
-2/ Paste this into your user settings (right window), remember if you already a line like that, then just paste the part in the brackets only:
+1. Open VS Code, click File, choose Preferences, choose Settings. It should now open two editing windows for settings.
+2. Paste this into your user settings (right window), remember if you already a line like that, then just paste the part in the brackets only:
 ```
 "files.associations": {
 	"*.uc": "javascript"
 }
 ```
-3/ Recommended to have a set up a VS Code workspace. Simply click File, choose "Add Folder to Workspace..." and add the Classes folder, doesn't matter whether the original folder or the directory junction. Finally save that workspace by the line below the "Add Folder..." option.
-4/ Go into the same settings windows, click on the "WORKSPACE SETTINGS" tab at near the top of the right window.
-5/ Paste this in between the "settings" brackets.
+3. Recommended to have a set up a VS Code workspace. Simply click File, choose "Add Folder to Workspace..." and add the Classes folder, doesn't matter whether the original folder or the directory junction. Finally save that workspace by the line below the "Add Folder..." option.
+4. Go into the same settings windows, click on the "WORKSPACE SETTINGS" tab at near the top of the right window.
+5. Paste this in between the "settings" brackets.
 ```
 "javascript.validate.enable": false
 ```
