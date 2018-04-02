@@ -45,7 +45,7 @@ All Vanilla Matters exclusive properties come with the "**VM_**" prefix for iden
 *Note:* Weapon detonation damage formula: Number of rounds in clip * Damage of each shot (HitDamage) * Number of shots/pellets each round has * Damage multiplier.
 ### AugMuscle
 - **muscleCost**: Since AugMuscle does not have a stable cost, this property basically holds the base cost that scales with weight and powerthrow.  
-*Note:* Energy rate formula: ( Decoration's Mass / 50 ) * muscleCost. Powerthrow cost is basically that number.
+*Note:* Energy rate formula: ( Decoration's Mass / 50 ) * muscleCost. Powerthrow cost is basically the result.
 
 ### Skill
 - **SwimmingLevelValues[4]**: SkillSwimming is removed so this is how we hold the swimming skill level values.
