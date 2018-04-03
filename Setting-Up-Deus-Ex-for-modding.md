@@ -45,7 +45,7 @@ pause
 ```
 - Create a new text file, copy the code above into it, then you must save it as a .bat file.
 - Remember to set the path and name properly before use.
-**- It can be run from anywhere you want as long as the paths are correctly set.**
+- **It can be run from anywhere you want as long as the paths are correctly set.**
 
 ### 2. Swap script:
 This script renames the Deusex.u file in System, then moves your Deusex.u file from your mod folder to it and back. Useful to let you use UnrealEd with your mod.
