@@ -79,7 +79,7 @@ There's no UnrealScript highlighting for VS Code, however we can get by by using
 	"*.uc": "javascript"
 }
 ```
-3. Recommended to have a set up a VS Code workspace. Simply click File, choose "Add Folder to Workspace..." and add the Classes folder, doesn't matter whether the original folder or the directory junction. Finally save that workspace by the line below the "Add Folder..." option.
+3. Recommended to set up a VS Code workspace. Simply click File, choose "Add Folder to Workspace..." and add the Classes folder, doesn't matter whether the original folder or the directory junction. Finally save that workspace by the line below the "Add Folder..." option.
 4. Go into the same settings windows, click on the "WORKSPACE SETTINGS" tab at near the top of the right window.
 5. Paste this in between the "settings" brackets.
 ```
