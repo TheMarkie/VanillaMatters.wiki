@@ -1,0 +1,22 @@
+### Features and Functionality
+- **Inventory item swapping**: You can now swap between an item and any other item(s), the feature will try to sort the items to make the best out of available space.
+- **Holding**:  You can now temporarily hold pickups by highlighting them, then left-clicking with empty hands.
+  - Left-click to use a held pickup.
+  - Right-clicking when highlighting nothing will attempt to take the item being held.
+  - Trying to loot a pickup (from the ground or a body) with a full inventory will attempt to put to make you hold it.
+- **Optional save mechanics: Forward Pressure**
+  - Saving now costs a full "pressure" bar. Loading is free.
+  - You can build pressure through various gameplay activities. The rates at which you build pressure scales with difficulties.
+
+- Left-clicking with empty hands while highlighting nothing will attempt to bring up the last held item.
+
+### Bugfixes
+- Infinite lockpick/multitool exploit.
+- Remote security terminal exploit.
+
+- Bullet ricochet sounds not playing.
+
+- Not being able to pick up bodies without enough inventory space.
+- Not being able to loot grenades or ammo properly from corpses.
+- Being able to pick up guns whose ammo you're already full of.
+- Not being able to pick up an item stack that exceeds your stack's capacity. Now it will fill your stack to full and stay with the remaining amount. Only a few occasions where this would make a difference.
