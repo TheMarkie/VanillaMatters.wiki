@@ -1,4 +1,4 @@
-### Features and Functionality
+## Features and Functionality
 - **Inventory item swapping**: You can now swap between an item and any other item(s), the feature will try to sort the items to make the best out of available space.
 - **Holding**:  You can now temporarily hold pickups by highlighting them, then left-clicking with empty hands.
   - Left-click to use a held pickup.
@@ -20,7 +20,7 @@
 - Supply crates health from 10 to 30.
 - Small metal crate mass from 40 to 50. No real difference, just to round up for Microfibral Muscle cost.
 
-### Bugfixes
+## Bugfixes
 - Infinite lockpick/multitool exploit.
 - Remote security terminal exploit.
 
