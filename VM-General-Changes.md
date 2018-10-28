@@ -8,10 +8,16 @@
   - Saving now costs a full "pressure" bar. Loading is free.
   - You can build pressure through various gameplay activities. The rates at which you build pressure scales with difficulties.
 
+&nbsp;
+
 - Left-clicking with empty hands while highlighting nothing will attempt to bring up the last held item.
+
+&nbsp;
 
 - Reworked default keybindings to be more modern.
 - IFF Light aug is now bound to F by default, has its own seperate entry in the Keys Customization menu.
+
+&nbsp;
 
 - You can now loot ammo from weapons that you don't have in your inventory.
 - Weapons in corpses that you don't have space for will stay with the corpse and you can pick them up again later.
@@ -24,7 +30,11 @@
 - Infinite lockpick/multitool exploit.
 - Remote security terminal exploit.
 
+&nbsp;
+
 - Bullet ricochet sounds not playing.
+
+&nbsp;
 
 - Not being able to pick up bodies without enough inventory space.
 - Not being able to loot grenades or ammo properly from corpses.
