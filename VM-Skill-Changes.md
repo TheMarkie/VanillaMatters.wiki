@@ -5,9 +5,13 @@
 
 ## Individual Skills
 ## [Skill Name]
-- [Description]
+- [Brief description]
+- **Covers:** [Affected things]
 - **Cost:** [Trained], [Advanced], [Master]  
 &nbsp;
 - [Changes]
 
-### Weapons: Destructive
+### Weapons: Ballistic
+- Standard skill for a general set of weapons.
+- **Covers:** Pistol, Assault Rifle, Assault Shotgun, Sawed-off Shotgun.
+- **Cost:** 1575, 3150, 5250.
