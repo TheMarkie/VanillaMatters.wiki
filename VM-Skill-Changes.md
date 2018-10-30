@@ -9,7 +9,6 @@
 - **Cost:** [Trained], [Advanced], [Master]
 
 &nbsp;
-
 - [Changes]
 
 ### Weapons: Destructive
