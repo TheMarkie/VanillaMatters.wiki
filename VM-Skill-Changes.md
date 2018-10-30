@@ -6,7 +6,7 @@
 ## Individual Skills
 ## [Skill Name]
 - [Description]
-- **Cost:** [Trained], [Advanced], [Master]
+- **Cost:** [Trained], [Advanced], [Master]  
 &nbsp;adsad
 &nbsp;
 - [Changes]
