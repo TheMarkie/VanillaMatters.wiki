@@ -8,10 +8,8 @@
   - Saving now costs a full "pressure" bar. Loading is free.
   - You can build pressure through various gameplay activities. The rates at which you build pressure scales with difficulties.  
 &nbsp;
-- Left-clicking with empty hands while highlighting nothing will attempt to bring up the last held item.
-
+- Left-clicking with empty hands while highlighting nothing will attempt to bring up the last held item.  
 &nbsp;
-
 - Reworked default keybindings to be more modern.
 - IFF Light aug is now bound to F by default, has its own seperate entry in the Keys Customization menu.  
 &nbsp;
