@@ -7,7 +7,7 @@
 ## [Skill Name]
 - [Description]
 - **Cost:** [Trained], [Advanced], [Master]
-&nbsp;
+&nbsp;adsad
 &nbsp;
 - [Changes]
 
