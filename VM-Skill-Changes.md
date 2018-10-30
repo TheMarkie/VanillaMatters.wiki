@@ -7,7 +7,8 @@
 ## [Skill Name]
 - [Description]
 - **Cost:** [Trained], [Advanced], [Master]
-&nbsp;
+&nbsp;&nbsp;
+
 - [Changes]
 
 ### Weapons: Destructive
