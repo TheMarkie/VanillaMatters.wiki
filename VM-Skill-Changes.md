@@ -58,6 +58,6 @@ Below are bonuses that all weapon skills give:
 - Tech Goggles duration rescaled from 12.5/16.67/25/50 to 30/37.5/45/60 seconds.
 - Tech Goggles perks:
   - ADVANCED: Unlocks infravision.
-  - MASTER: Unlocks short range sonar imaging.
+  - MASTER: Unlocks short range sonar imaging.  
 &nbsp;
 - Now gives a flat lung capacity bonus of 5/10/15 seconds.
