@@ -53,4 +53,11 @@ Below are bonuses that all weapon skills give:
 - **Covers:** Ballistic Armor, Hazmat Suit, Rebreather, Tech Goggles, Adaptive Armor, Swimming.
 - **Cost:** 900, 1800, 3000.  
 &nbsp;
-- 
+- Rebreather duration rescaled from 50/66.67/200 to 30/37.5/45/60 seconds.
+- Hazmat Suit, Adaptive Armor duration rescaled from 12.5/16.67/25/50 to 15/18.75/22.5/30 seconds.
+- Tech Goggles duration rescaled from 12.5/16.67/25/50 to 30/37.5/45/60 seconds.
+- Tech Goggles perks:
+  - ADVANCED: Unlocks infravision.
+  - MASTER: Unlocks short range sonar imaging.
+&nbsp;
+- Now gives a flat lung capacity bonus of 5/10/15 seconds.
