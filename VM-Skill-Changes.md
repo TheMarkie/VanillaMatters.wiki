@@ -61,3 +61,25 @@ Below are bonuses that all weapon skills give:
   - MASTER: Unlocks short range sonar imaging.  
 &nbsp;
 - Now gives a flat lung capacity bonus of 5/10/15 seconds.
+
+### Medicine
+*Now covers bioelectric cells.*
+- **Covers:** Medkits, Bio-electric Cells.
+- **Cost:** 1125, 2250, 3750.  
+&nbsp;
+- Medkit heal amount rescaled from 30/60/75/90 to 35/55/85/125 points.
+- Bio-electric cell recharge amount rescaled from 25 to 15/25/40/60 points.
+
+### Lockpicking
+*Less effective but much cheaper.*
+- **Covers:** Lockpicking.
+- **Cost:** 900, 1800, 3000.  
+&nbsp;
+- Unlock amount rescaled from 10/25/40/75 to 7.5/10/20/40%.
+
+### Electronics
+*Less effective but much cheaper.*
+- **Covers:** Bypassing.
+- **Cost:** 900, 1800, 3000.  
+&nbsp;
+- Bypass amount rescaled from 10/25/40/75 to 7.5/10/20/40%.
