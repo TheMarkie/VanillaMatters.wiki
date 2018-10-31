@@ -9,7 +9,17 @@
 - **Covers:** [Affected things]
 - **Cost:** [Trained], [Advanced], [Master]  
 &nbsp;
-- [Changes]
+- [Changes]  
+
+## Weapon Skills
+Below are bonuses that all weapon skills give:
+- Vanilla bonuses:
+  - Damage: +20/50/100%.
+  - Acccuracy: +5/12.5/25%.
+  - Reload time: -10/25/50%.
+- VM-specific bonuses (apply to guns only):
+  - Stabilization time: -20/50/100%.
+  - Recoil recovery: +10/25/50%.
 
 ### Weapons: Ballistic
 - Standard skill for a general set of weapons.
