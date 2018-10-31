@@ -1,7 +1,7 @@
 ## Overview
 - All weapon skills have been reorganized to cover different sets of weapons.
 - Some skills have merged together to cover multiple fields of effects.
-- All skill costs have been rescaled to adapt to their new changes.
+- All skill costs have been rescaled to adapt to their new changes.  
 &nbsp;
 - Skill tooltips have been overhauled to display bonus values previously hidden or correct misleading info.
 
@@ -36,7 +36,7 @@ Below are bonuses that all weapon skills give:
 ### Weapons: Destructive
 - A merge between Weapons: Heavy and Demolition.
 - **Covers:** PS20, LAW, GEP Gun, Flamethrower, Plasma Rifle, grenades, grenade disarming.
-- **Cost:** 1575, 3150, 5250.
+- **Cost:** 1575, 3150, 5250.  
 &nbsp;
 - Safety margin for disarming grenades rescaled from 1/2/5/10 to 1/1.8/3/5 seconds.
 - Now increases gas grenade max stun duration by 20/50/100%.
@@ -44,13 +44,13 @@ Below are bonuses that all weapon skills give:
 ### Weapons Low-Tech
 - Still mostly the same.
 - **Covers:** All melee weapons, Pepper Gun, Throwing Knives.
-- **Cost:** 1350, 2700, 4500.
+- **Cost:** 1350, 2700, 4500.  
 &nbsp;
 - Now increases prod and pepper spray stun duration by 20/50/100%.
 
 ### Environmental Training
 - Merged with Swimming.
 - **Covers:** Ballistic Armor, Hazmat Suit, Rebreather, Tech Goggles, Adaptive Armor, Swimming.
-- **Cost:** 900, 1800, 3000.
+- **Cost:** 900, 1800, 3000.  
 &nbsp;
 - 
