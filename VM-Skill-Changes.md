@@ -7,7 +7,7 @@
 
 ## Individual Skills
 ## [Skill Name]
-- [Brief description]
+*[Brief description]*
 - **Covers:** [Affected things]
 - **Cost:** [Trained], [Advanced], [Master]  
 &nbsp;
@@ -24,17 +24,17 @@ Below are bonuses that all weapon skills give:
   - Recoil recovery: +10/25/50%.
 
 ### Weapons: Ballistic
-- Standard skill for a general set of weapons.
+*Standard skill for a general set of weapons.*
 - **Covers:** Pistol, Assault Rifle, Assault Shotgun, Sawed-off Shotgun.
 - **Cost:** 1575, 3150, 5250.
 
 ### Weapons: Precision
-- Specialized skill for weapons that require precisive aim.
+*Specialized skill for weapons that require precisive aim.*
 - **Covers:** Stealth Pistol, Mini-Crossbow, Sniper Rifle.
 - **Cost:** 1575, 3150, 5250.
 
 ### Weapons: Destructive
-- A merge between Weapons: Heavy and Demolition.
+*A merge between Weapons: Heavy and Demolition.*
 - **Covers:** PS20, LAW, GEP Gun, Flamethrower, Plasma Rifle, grenades, grenade disarming.
 - **Cost:** 1575, 3150, 5250.  
 &nbsp;
@@ -42,14 +42,14 @@ Below are bonuses that all weapon skills give:
 - Now increases gas grenade max stun duration by 20/50/100%.
 
 ### Weapons Low-Tech
-- Still mostly the same.
+*Still mostly the same.*
 - **Covers:** All melee weapons, Pepper Gun, Throwing Knives.
 - **Cost:** 1350, 2700, 4500.  
 &nbsp;
 - Now increases prod and pepper spray stun duration by 20/50/100%.
 
 ### Environmental Training
-- Merged with Swimming.
+*Merged with Swimming.*
 - **Covers:** Ballistic Armor, Hazmat Suit, Rebreather, Tech Goggles, Adaptive Armor, Swimming.
 - **Cost:** 900, 1800, 3000.  
 &nbsp;
