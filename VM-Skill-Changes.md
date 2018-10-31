@@ -83,3 +83,13 @@ Below are bonuses that all weapon skills give:
 - **Cost:** 900, 1800, 3000.  
 &nbsp;
 - Bypass amount rescaled from 10/25/40/75 to 7.5/10/20/40%.
+
+### Computer
+*Bit more expensive due to the new hacking rework!*
+- **Covers:** Hacking.
+- **Cost:** 900, 1800, 3000.  
+&nbsp;
+- Available hacking time rescaled from 15/30/60 seconds to 7/14/28 seconds.
+
+## Bugfixes
+- A bug where Weapons: Pistol always starts at Trained (it doesn't exist anymore lol).
