@@ -11,4 +11,4 @@
 - Infravision's screen overlay color is changed from red to blue.
 
 ## UI
-- Augmentation hotbar: All active augs can now be dragged and dropped on a hotbar which works similarly to the item hotbar. There are 10 slots, each slot's hotkey is rebindable.
+- **Augmentation hotbar:** All active augs can now be dragged and dropped on a hotbar which works similarly to the item hotbar. There are 10 slots, each slot's hotkey is rebindable.
