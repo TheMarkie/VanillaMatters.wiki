@@ -16,3 +16,5 @@
 - [Notes]
 
 ### Aqualung
+**Passive**
+- **Cost:** None
