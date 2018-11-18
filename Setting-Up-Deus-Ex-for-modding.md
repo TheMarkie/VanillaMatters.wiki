@@ -1,6 +1,6 @@
 _This guide includes the basics you need to start modding Deus Ex_
 
-## Preperation
+## Preparation
 [Deus Ex SDK](http://www.moddb.com/games/deus-ex/downloads/sdk-v1112fm)  
 A good text editor like [Visual Studio Code](https://code.visualstudio.com/) (which I use)
 
