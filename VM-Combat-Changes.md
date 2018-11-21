@@ -2,4 +2,11 @@
 - **Gunplay overhaul:** The entirety of gunplay has been reworked to bring it to par with the FPS standards of the era the game was released in, while retaining the subtleties of the original.
   - **Guns now have proper recoil and recticle bloom**. Recoil, bloom, recoil and bloom recovery are affected by the gun's upgrades and the respective weapon skill proficiency.
   - The original increasing accuracy bonus from standing still is **replaced by 5 seperate accuracy states**: running, walking, crouch-walking, standing, crouching. Transitioning between states is gradual and the timespan depends on weapon skill proficiency.
-  - 
+  - Your accuracy flinches on taking damage, and injuries affect your aim more subtly.  
+&nbsp;
+- **Damage overhaul:** The underlying calculations around damage have been "reformed" to be more reasonable. Previously the game was hardcoded to make you do twice as much damage as shown anywhere, now everything deals as expected.
+&nbsp;
+- Laser upgrade now only provides 100% accuracy when you walk or slower.
+- Scope now only provides 100% accuracy when you stand still.
+- It takes a small amount of time for laser/scope to gain 100% accuracy when the conditions are met, amount depends on difficulty.
+
