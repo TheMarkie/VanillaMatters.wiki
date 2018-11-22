@@ -8,7 +8,7 @@
   - Damage vs enemies will pretty much remain the same.
   - Damage to you will see an increase, making direct combat harder. You should now take damage resistance more seriously.
   - Weapons now have higher damage values in general, which means percentage-based damage bonus and resistance are much smoother than before.
-  - Enemies' limb healths have been readjusted to accomodate this, now you can cripple them slightly easier.
+  - Enemies' limb healths have been readjusted to accomodate this, now you can cripple them slightly easier.  
 &nbsp;
 - Laser upgrade now only provides 100% accuracy when you walk or slower.
 - Scope now only provides 100% accuracy when you stand still.
