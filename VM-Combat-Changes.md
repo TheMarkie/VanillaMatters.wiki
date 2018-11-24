@@ -9,7 +9,7 @@
   - Damage to you will see an increase, making direct combat harder. You should now take damage resistance more seriously.
   - Weapons now have higher damage values in general, which means percentage-based damage bonus and resistance are much smoother than before.  
 &nbsp;
-- Automatic and semi-automatic weapons should now work as expected. No more forced burst firing, and semi-automatic weapons only fire once per click.
+- Automatic and semi-automatic weapons should now work as expected. No more forced burst firing, and semi-automatic weapons only fire once per click.  
 &nbsp;
 - Laser upgrade now only provides 100% accuracy when you walk or slower.
 - Scope now only provides 100% accuracy when you stand still.
