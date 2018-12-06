@@ -10,3 +10,4 @@
 - All weapons have been tweaked to accomodate the [**gunplay overhaul** and **damage overhaul**](https://github.com/TheMarkie/VanillaMatters/wiki/VM-Combat-Changes#overview), this means they will all have new values for damage and other internal aspects. These values are rather difficult to articulate and superfluous to display so below are only significant changes to any weapon.
 ### Pistol
 - Can no longer have range mods.
+### 
