@@ -2,13 +2,13 @@
 - The initial hacking/breaking in process is unchanged.  
 &nbsp;
 - After the initial hacking process, the player's "time budget" (time before detection) goes into idle mode. When in idle mode, the time budget drains incredibly slowly (10% of normal rate).
-  - _Minor actions_ like using the cameras (move, rotate, zoom), and reading emails are free.
-  - **Major actions** like disabling/enabling cameras, unlocking/locking/opening/closing doors, controlling turrets **now cost "time"**.  
+  - _Minor actions_ like using the cameras, and reading emails are free.
+  - **Major actions** like toggling cameras, manipulating doors, controlling turrets **now cost "time"**.  
 &nbsp;
 - "**Time cost**" drains off the time budget incredibly fast, the more actions being taken while time cost is being drained off, the faster it drains.
 - A major action will not cost time twice. You can cycle between turret modes and it will only drain the cost once.
   - Does not carry over to future hacking sessions.
-- Time cost is culmulative, amount drained is independent of how fast it drains.
+- Time cost is culmulative, and the amount drained is independent of how fast it drains.
 - The player is detected and punished as normal if they run out of time.  
 &nbsp;
 - Available time budget is 7/14/28 seconds, depends on [**Computer** skill](https://github.com/TheMarkie/VanillaMatters/wiki/VM-Skill#computer).
