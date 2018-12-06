@@ -12,6 +12,7 @@
 - The player is detected and punished as normal if they run out of time.  
 &nbsp;
 - Available time budget is 7/14/28 seconds, depends on [**Computer** skill](https://github.com/TheMarkie/VanillaMatters/wiki/VM-Skill#computer).
+- You are shown how much time you have left.
 - Time budget requires 15 minutes to recharge from nothing to full, no matter how big.
   - The remaining time budget before logout is saved and regenerated from there.
 
