@@ -1,7 +1,7 @@
 ## Overview
 - The initial hacking/breaking in process is unchanged.  
 &nbsp;
-- After the initial hacking process, the player's "**time budget**" (time before detection) goes into **idle mode**. When in **idle mode**, the time budget drains incredibly slowly (10% of normal rate).
+- After the initial hacking process, the player's "**time budget**" (time before detection) goes into **idle mode**. When in **idle mode**, the **time budget** drains incredibly slowly (10% of normal rate).
   - _Minor actions_ like using the cameras or reading emails do not affect the drain rate.
   - **Major actions** like toggling cameras, manipulating doors, or controlling turrets **now cost "time"**.  
 &nbsp;
