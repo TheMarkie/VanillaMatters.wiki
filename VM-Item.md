@@ -45,3 +45,13 @@
   - **ADVANCED:** Unlocks infravision.
   - **MASTER:** Unlocks short range sonar imaging.
   - _You can press the Reload key when holding a pair of goggles (that you're using) to toggle between vision types._
+
+# Weapon Mods
+## Overview
+- All weapon mods (except Laser and Scope) now display what bonus they give in their description.
+
+## Individual Weapon Mods
+### Accuracy
+- Now gives a flat +2.5% accuracy instead of +10% of the weapon's accuracy.
+### Recoil
+- Now actually gives a -10% recoil bonus. Previously it gave nothing.
