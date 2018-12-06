@@ -11,6 +11,12 @@
 - Time cost is culmulative, amount drained is independent of how fast it drains.
 - The player is detected and punished as normal if they run out of time.  
 &nbsp;
-- Time budget depends on [**Computer** skill](https://github.com/TheMarkie/VanillaMatters/wiki/VM-Skill#computer).
+- Available time budget is 7/14/28 seconds, depends on [**Computer** skill](https://github.com/TheMarkie/VanillaMatters/wiki/VM-Skill#computer).
 - Time budget requires 15 minutes to recharge from nothing to full, no matter how big.
   - The remaining time budget before logout is saved and regenerated from there.
+
+## Time costs
+- 5 seconds: disabling/enabling cameras, unlocking/locking/opening/closing doors.
+- 7.5 seconds: special options, cycling turret states.
+- When draining money from ATMs, time cost scales with amount drained.
+  - Formula: Amount of credits / 50.
