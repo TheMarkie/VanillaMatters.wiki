@@ -25,20 +25,25 @@
 
 ## Individual Charged Pickups
 - Some values are listed in progression, displaying how they change when their respective skill is upgrade:
-  - Untrained/Trained/Advanced/Master
+  - Untrained/Trained/Advanced/Master.
+
 ### Ballistic Armor
 - **Now only drains when taking damage**. Still blocks only a portion of the damage.
 - Capable of taking 300/400/600/1200 damage in total.
+
 ### Hazmat Suit
 - Duration rescaled from 12.5/16.67/25/50 to 15/18.75/22.5/30 seconds.
 - **Now protects you from a more consistent range of damage types**:
   - Vanilla: All gasses, poison.
   - **Vanilla Matters:** All gasses, poison, fire, electricity, EMP.
     - Consistent to the vanilla tooltip.
+
 ### Adaptive Armor
 - Duration rescaled from 12.5/16.67/25/50 to 15/18.75/22.5/30 seconds.
+
 ### Rebreather
 - Duration rescaled from 50/66.67/200 to 30/37.5/45/60 seconds.
+
 ### Tech Goggles
 - Duration rescaled from 12.5/16.67/25/50 to 30/37.5/45/60 seconds.
 - **(NEW) Skill perks**:
@@ -53,5 +58,6 @@
 ## Individual Weapon Mods
 ### Accuracy
 - Now gives a flat +2.5% accuracy instead of +10% of the weapon's accuracy.
+
 ### Recoil
 - Now actually gives a -10% recoil bonus. Previously it gave nothing.
