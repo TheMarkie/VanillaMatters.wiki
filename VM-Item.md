@@ -31,9 +31,9 @@
 - Capable of taking 300/400/600/1200 damage in total.
 ### Hazmat Suit
 - Duration rescaled from 12.5/16.67/25/50 to 15/18.75/22.5/30 seconds.
-- Now protects you from a more consistent range of damage types:
+- **Now protects you from a more consistent range of damage types**:
   - Vanilla: All gasses, poison.
-  - Vanilla Matters: All gasses, poison, fire, electricity, EMP.
+  - **Vanilla Matters:** All gasses, poison, fire, electricity, EMP.
     - Consistent to the vanilla tooltip.
 ### Adaptive Armor
 - Duration rescaled from 12.5/16.67/25/50 to 15/18.75/22.5/30 seconds.
@@ -42,6 +42,6 @@
 ### Tech Goggles
 - Duration rescaled from 12.5/16.67/25/50 to 30/37.5/45/60 seconds.
 - **(NEW) Skill perks**:
-  - ADVANCED: Unlocks infravision.
-  - MASTER: Unlocks short range sonar imaging.
+  - **ADVANCED:** Unlocks infravision.
+  - **MASTER:** Unlocks short range sonar imaging.
   - You can press the Reload key when holding a pair of goggles (that you're using) to toggle between vision types.
