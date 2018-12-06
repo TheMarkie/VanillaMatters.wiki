@@ -14,7 +14,9 @@
 - **Light** aug is now bound to F by default, has its own seperate entry in the Keys Customization menu.  
 &nbsp;
 - You can now loot ammo from weapons that you don't have in your inventory.
-- Weapons in corpses that you don't have space for will stay with the corpse and you can pick them up again later.
+- Weapons in corpses that you don't have space for will stay with the corpse and you can pick them up again later.  
+&nbsp;
+- Your hands' skin in first person view now follows your initial player skin choice. Credits to Bogie for the skin textures.
 
 ## Miscellaneous Tweaks
 - Supply crates health from 10 to 30.
