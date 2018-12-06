@@ -9,7 +9,7 @@
 - A major action will not cost time twice. You can cycle between turret modes and it will only drain the cost once.
   - Does not carry over to future hacking sessions.
 - Time cost is culmulative, amount drained is independent of how fast it drains.
-- If half of the cost exceeds the remaining time budget, the player is automatically detected (and punished).  
+- The player is detected and punished as normal if they run out of time.  
 &nbsp;
 - Time budget requires 15 minutes to recharge from nothing to full, no matter how big.
   - The remaining time budget before logout is saved and regenerated from there.
