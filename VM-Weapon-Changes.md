@@ -8,8 +8,11 @@
 
 ## Individual Weapons
 - All weapons have been tweaked to accomodate the [**gunplay overhaul** and **damage overhaul**](https://github.com/TheMarkie/VanillaMatters/wiki/VM-Combat-Changes#overview), this means they will all have new values for damage and other internal aspects. These values are rather difficult to articulate and superfluous to display so below are only significant changes to any weapon.
+- Base headshot damage multiplier is now x4.
 ### Pistol
 - Can no longer have range or scope mods.
+### Stealth Pistol
+- Now has a headshot damage multiplier of x6 (higher than normal).
 ### Sniper Rifle
 - Can no longer have accuracy or range mods.
 ### PS20
@@ -29,3 +32,5 @@
 - Can now "headshot", causing x4 stun duration.
 ### Crowbar
 - Now deals x2 damage to doors, lids and containers.
+### Dragon's Tooth Sword
+- Now has a headshot damage multiplier of x2 (lower than normal).
