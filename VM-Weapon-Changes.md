@@ -17,15 +17,15 @@
 ### Gas Grenade
 - Blast radius reduced, but gas cloud distribution reformulated to have more consistent coverage. 
 - Now constantly stuns anybody caught in the gas clouds.
-- Gas clouds now last for a base duration of 15 seconds, resulting in 15/18/22.5/30 seconds with skill levels.
+- Gas clouds now last for a base of 15 seconds, 15/18/22.5/30 seconds with skill levels.
 ### Mini-crossbow
 - **(NEW) Injector Darts**: Replace Flare Darts. Capable of "injecting" a computer or console, granting remote access. Also deal EMP damage to robots.
 ### Pepper Gun
-- Now stuns for a base amount of 7 seconds, resulting in 7/8/10/14 seconds with skill levels.
+- Now stuns for a base of 7 seconds, 7/8/10/14 seconds with skill levels.
 ### Baton
 - Can now "headshot", dealing x4 damage.
 ### Prod
-- Now stuns for a base amount of 10 seconds, resulting in 10/12/15/20 seconds with skill levels.
+- Now stuns for a base of 10 seconds, 10/12/15/20 seconds with skill levels.
 - Can now "headshot", causing x4 stun duration.
 ### Crowbar
 - Now deals x2 damage to doors, lids and containers.
