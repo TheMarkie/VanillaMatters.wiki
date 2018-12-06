@@ -89,6 +89,7 @@ Below are bonuses that all weapon skills give:
 - **Covers:** Hacking.
 - **Cost:** 900, 1800, 3000.  
 &nbsp;
+- [**Hacking Rework**](https://github.com/TheMarkie/VanillaMatters/wiki/VM-Hacking-Mechanics)
 - Available hacking time rescaled from 15/30/60 seconds to 7/14/28 seconds.
 
 ## Bugfixes
