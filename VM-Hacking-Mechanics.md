@@ -1,8 +1,10 @@
 ## Overview
-- The initial hacking/breaking in process is unchanged.
+- The initial hacking/breaking in process is unchanged.  
+&nbsp;
 - After the initial hacking process, the player's "time budget" (time before detection) goes into idle mode. When in idle mode, the time budget drains incredibly slowly (10% of normal rate).
   - _Minor actions_ like using the cameras (move, rotate, zoom), and reading emails are free.
-  - **Major actions** like disabling/enabling cameras, unlocking/locking/opening/closing doors, controlling turrets **now cost "time"**.
+  - **Major actions** like disabling/enabling cameras, unlocking/locking/opening/closing doors, controlling turrets **now cost "time"**.  
+&nbsp;
 - "**Time cost**" drains off the time budget incredibly fast, the more actions being taken while time cost is being drained off, the faster it drains.
 - A major action will not cost time twice. You can cycle between turret modes and it will only drain the cost once.
   - Does not carry over to future hacking sessions.
