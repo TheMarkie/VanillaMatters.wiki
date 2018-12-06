@@ -15,7 +15,7 @@
 - Time budget requires 15 minutes to recharge from nothing to full, no matter how big.
   - The remaining time budget before logout is saved and regenerated from there.
 
-## Time costs
+## Time Costs
 - 5 seconds: disabling/enabling cameras, unlocking/locking/opening/closing doors.
 - 7.5 seconds: special options, cycling turret states.
 - When draining money from ATMs, time cost scales with amount drained.
