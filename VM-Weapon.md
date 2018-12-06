@@ -8,7 +8,8 @@
 
 ## Individual Weapons
 - All weapons have been tweaked to accomodate the [**gunplay overhaul** and **damage overhaul**](https://github.com/TheMarkie/VanillaMatters/wiki/VM-Combat-Changes#overview), this means they will all have new values for damage and other internal aspects. These values are rather difficult to articulate and superfluous to display so below are only significant changes to any weapon.
-- Base headshot damage multiplier is now x4.
+- Base headshot damage multiplier is now x4.  
+&nbsp;
 - Some values are listed in progression, displaying how they change when their respective skill is upgrade:
   - Untrained/Trained/Advanced/Master.
 
