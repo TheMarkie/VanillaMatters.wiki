@@ -11,5 +11,5 @@
 - Time cost is culmulative, amount drained is independent of how fast it drains.
 - If half of the cost exceeds the remaining time budget, the player is automatically detected (and punished).  
 &nbsp;
-Time budget requires 15 minutes to recharge from nothing to full, no matter how big.
+- Time budget requires 15 minutes to recharge from nothing to full, no matter how big.
   - The remaining time budget before logout is saved and regenerated from there.
