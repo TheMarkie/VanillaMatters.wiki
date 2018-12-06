@@ -7,7 +7,7 @@
 &nbsp;
 - Baton and Prod can now "headshot".  
 &nbsp;
-- Stun mechanics reworked: Previously all stuns vs enemies all had the same duration of 30 seconds, now different weapons will have different stun durations (equal to their "damage" value).
+- **Stun mechanics rework**: Previously all stuns vs enemies all had the same duration of 30 seconds, now different weapons will have different stun durations (equal to their "damage" value).
 
 ## Bugfixes
 - Stunned enemies not receiving "backstab" damage bonus.
