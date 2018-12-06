@@ -12,6 +12,14 @@
 - Can no longer have range or scope mods.
 ### Sniper Rifle
 - Can no longer have accuracy or range mods.
+### PS20
+- Now ignites things in its blast radius.
+### Gas Grenade
+- Blast radius reduced, but gas cloud distribution reformulated to have more consistent coverage. 
+- Now constantly stuns anybody caught in the gas clouds.
+- Gas clouds now last for a base duration of 15 seconds, resulting in 15/18/22.5/30 seconds with skill levels.
+### Mini-crossbow
+- **(NEW) Injector Darts**: Replace Flare Darts. Capable of "injecting" a computer or console, granting remote access. Also deal EMP damage to robots.
 ### Pepper Gun
 - Now stuns for a base amount of 7 seconds, resulting in 7/8/10/14 seconds with skill levels.
 ### Baton
