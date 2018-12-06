@@ -44,4 +44,4 @@
 - **(NEW) Skill perks**:
   - **ADVANCED:** Unlocks infravision.
   - **MASTER:** Unlocks short range sonar imaging.
-  - You can press the Reload key when holding a pair of goggles (that you're using) to toggle between vision types.
+  - _You can press the Reload key when holding a pair of goggles (that you're using) to toggle between vision types._
