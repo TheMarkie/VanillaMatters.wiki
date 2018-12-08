@@ -1,5 +1,5 @@
 ## AI Overhaul
-Behaviors related to detection, search and combat have been overhauled to be more believable and fun. This overhaul is also to accomodate the new Thief-like stealth mechanics.  
+Behaviors related to detection, search and combat have been overhauled to be more believable and fun. This overhaul is also to accomodate the new [**Thief-like stealth mechanics**](https://github.com/TheMarkie/VanillaMatters/wiki/VM-Stealth).  
 **NOTE:** *All changes below apply for **all** AI characters, but they're more relevant to enemy AI so they'll be worded like so.*
 - **Enemies no longer automatically know where you are** when they're attacked. They try to guess the direction the attack comes from and search there.
 - **Enemies now communicate more believably between each other**. They no longer automatically know where you are when they see an alarmed ally (of them).
