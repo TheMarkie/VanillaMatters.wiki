@@ -1,3 +1,4 @@
+### This page needs some updates to be suitable with the new Vanilla Matters version, it's still perfectly usable, just tiny bit outdated.
 _This guide includes the basics you need to start modding Deus Ex_
 
 ## Preparation
