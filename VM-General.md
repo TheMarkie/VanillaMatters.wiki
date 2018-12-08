@@ -18,7 +18,8 @@
 &nbsp;
 - Your hands' skin in first person view now follows your initial player skin choice. Credits to Bogie for the skin textures.  
 &nbsp;
-- Unconscious bodies will now display their vague identity (like dead bodies). The order of the identity and their state is also flipped.
+- Unconscious bodies will now display their vague identity (like dead bodies).
+  - The text order of the identity and their state is also flipped.
 - **Unconscious bodies can now drown** if you put them in the water for too long.
 
 ## Miscellaneous Tweaks
