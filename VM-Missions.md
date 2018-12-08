@@ -22,3 +22,9 @@
 - All your ammo is now removed in the weapon strip.  
 &nbsp;
 - **Rescuing Miguel now rewards 150 skill points.**
+
+### Mission 06 - Hong Kong
+- **Deactivating your killswitch now rewards 200 skill points.**
+
+### Mission 08 - New York City (Third Visit)
+- Ford Schick should now appear as intended. Previously the flag that triggered his spawn would expire before this mission.
