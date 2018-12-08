@@ -21,7 +21,7 @@
 - Unconscious bodies will now display their vague identity (like dead bodies).
   - The text order of the identity and their state (dead or unconscious) is also flipped.
 - **Unconscious bodies can now drown** if you put them in the water for too long.
-  - Their state will say *Drowned*.
+  - Their state will say **Drowned**.
 
 ## Miscellaneous Tweaks
 - Supply crates health from 10 to 30.
