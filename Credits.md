@@ -6,4 +6,4 @@
 ### And finally, thank `YOU` for being interested :)
 
 ### Specific Mentions
-- **Bogie** - Made the extra hand skin textures, also the Injector darts textures and icons.
+- **`Bogie`** - Made the extra hand skin textures, also the Injector darts textures and icons.
