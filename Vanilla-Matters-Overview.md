@@ -9,7 +9,7 @@
 ### [Technical Improvements](https://github.com/TheMarkie/VanillaMatters/wiki/VM-Technical)
 ### [General Gameplay](https://github.com/TheMarkie/VanillaMatters/wiki/VM-General)
 ### [UI and HUD](https://github.com/TheMarkie/VanillaMatters/wiki/VM-UI-and-HUD)
-### [Missions](https://github.com/TheMarkie/VanillaMatters/wiki/VM-Missions)
+### [Missions - SPOILER WARINGS](https://github.com/TheMarkie/VanillaMatters/wiki/VM-Missions)
 ### [AI](https://github.com/TheMarkie/VanillaMatters/wiki/VM-AI)
 
 ## Character Development
