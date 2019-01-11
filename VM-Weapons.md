@@ -10,6 +10,10 @@
 - All weapons have been tweaked to accomodate the [**gunplay and damage overhaul**](https://github.com/TheMarkie/VanillaMatters/wiki/VM-Combat#gunplay_overhaul), this means they will all have new values for damage and other internal aspects. These values are rather difficult to articulate and superfluous to display so below are only significant changes to any weapon.
 - Base headshot damage multiplier is now x4.  
 &nbsp;
+- "Backstab" damage bonus is now granted when you hit an enemy from any angle, not just the back, but **they must be unalarmed**.
+  - Works for Baton and Prod only.
+  - _Previously all weapons would do 10x their damage when hit directly behind an enemy in melee range._  
+&nbsp;
 - Some values are listed in progression, displaying how they change when their respective skill is upgrade:
   - Untrained/Trained/Advanced/Master.
 
