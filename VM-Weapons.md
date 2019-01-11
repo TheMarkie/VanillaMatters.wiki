@@ -11,7 +11,7 @@
 - Base headshot damage multiplier is now x4.  
 &nbsp;
 - "Backstab" damage bonus is now granted when you hit an enemy from any angle, not just the back, but **they must be unalarmed**.
-  - Works for Baton and Prod only.
+  - Works for **Baton** and **Prod** only.
   - _Previously all weapons would do 10x their damage when hit directly behind an enemy in melee range._  
 &nbsp;
 - Some values are listed in progression, displaying how they change when their respective skill is upgrade:
