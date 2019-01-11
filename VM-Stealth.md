@@ -6,7 +6,7 @@ For the first time ever, **Deus Ex has a Thief-like stealth system**. Now light 
 
 ## Overview
 - "Backstab" damage bonus is now granted when you hit an enemy from any angle, not just the back, but **they must be unalarmed**.
-  - Works for Baton and Prod only.  
+  - Works for **Baton** and **Prod** only.  
 &nbsp;
 - Baton and Prod can now "headshot".  
 &nbsp;
