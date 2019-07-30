@@ -72,21 +72,10 @@ if exist "Deusex_old.u" (
 ```
 
 ### 3. Visual Studio Code Syntax-Highlighting:
-There's no UnrealScript highlighting for VS Code, however we can get by by using the JavaScript highlighting. Some configurations have to be made though.
-1. Open VS Code, click File, choose Preferences, choose Settings. It should now open two editing windows for settings.
-2. Paste this into your user settings (right window), remember if you already a line like that, then just paste the part in the brackets only:
-```
-"files.associations": {
-	"*.uc": "javascript"
-}
-```
-3. Recommended to set up a VS Code workspace. Simply click File, choose "Add Folder to Workspace..." and add the Classes folder, doesn't matter whether the original folder or the directory junction. Finally save that workspace by the line below the "Add Folder..." option.
-4. Go into the same settings windows, click on the "WORKSPACE SETTINGS" tab at near the top of the right window.
-5. Paste this in between the "settings" brackets.
-```
-"javascript.validate.enable": false
-```
-After this, you've finally disabled the javascript validator that triggers error messages all over your .uc files, and you can now use JavaScript highlighting for UnrealScript.
+There are currently two UnrealScript highlighters on VS Code:  
+[Eliot van Uytfanghe's](https://marketplace.visualstudio.com/items?itemName=EliotVU.uc)  
+[Eric Blade's](https://marketplace.visualstudio.com/items?itemName=EricBlade.vscode-unrealscript)
+Personally I recommend Eliot van Uytfanghe's because it has better coloring overall. However there is a minor problem with error highlighting being forced on, and causes a lot of scripts to have errors when there is none (because workspace is missing folders).
 
 ## Helpful Resources
 ### [Caustic Staff's tutorial compilation](https://www.dx-revision.com/dxtutorials/tack/UnrealScript.htm):  
