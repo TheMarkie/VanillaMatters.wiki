@@ -74,7 +74,7 @@ if exist "Deusex_old.u" (
 ### 3. Visual Studio Code Syntax-Highlighting:
 There are currently two UnrealScript highlighters on VS Code:  
 [Eliot van Uytfanghe's](https://marketplace.visualstudio.com/items?itemName=EliotVU.uc)  
-[Eric Blade's](https://marketplace.visualstudio.com/items?itemName=EricBlade.vscode-unrealscript)
+[Eric Blade's](https://marketplace.visualstudio.com/items?itemName=EricBlade.vscode-unrealscript)  
 Personally I recommend Eliot van Uytfanghe's because it has better coloring overall. However there is a minor problem with error highlighting being forced on, and causes a lot of scripts to have errors when there is none (because workspace is missing folders).
 
 ## Helpful Resources
