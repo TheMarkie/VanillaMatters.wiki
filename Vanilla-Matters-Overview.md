@@ -50,7 +50,6 @@
 
 ### [Weapons](https://github.com/TheMarkie/VanillaMatters/wiki/VM-Weapons)
 - All weapons have been tweaked to accomodate the gunplay overhaul. Automatic and semi-automatic weapons now fire as expected.
-- Sawed-Off Shotgun is now pump action.
 - New mini-crossbow ammo type, **Injector Dart**.
 - Some other mechanic changes.
 
