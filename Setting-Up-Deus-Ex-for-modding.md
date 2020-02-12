@@ -1,5 +1,4 @@
 ### This page needs some updates to be suitable with the new Vanilla Matters version, it's still perfectly usable, just tiny bit outdated.
-_This guide includes the basics you need to start modding Deus Ex_
 
 ## Preparation
 [Deus Ex SDK](http://www.moddb.com/games/deus-ex/downloads/sdk-v1112fm)  
@@ -7,7 +6,7 @@ A good text editor like [Visual Studio Code](https://code.visualstudio.com/) (wh
 
 ## Installation
 1. Install the Deus Ex SDK. It will also prompt you to install ConEdit, get it just in case.
-- **Skip** to Utilities if you only want to play around with Vanilla Matters codebase only, grab the two scripts there and continue in the readme.
+- **Skip to Utilities** if you only want to play around with Vanilla Matters codebase.
 2. Open the UnrealEd you just installed. On the rightmost column, select "Classes" from the dropdown menu at the top.
 3. You should now have a look at all the classes, at the bottom of the column is a set of buttons, click "Export All".
 4. The editor should freeze for a little bit, after that you're done. Congratulations, you're now set for modding.
@@ -20,62 +19,40 @@ A good text editor like [Visual Studio Code](https://code.visualstudio.com/) (wh
 
 ## Utilities
 ### 1. Compile script:
-This simple batch script automates the compilation process, it renames the current Deusex.u for you, then compiles, then moves the new .u file to your respective mod folder.
+To be placed in your Deus Ex/System folder (or VanillaMatters/System if you're using the VM codebase).
+
+This script renames the necessary .u files, then does the compiling, and handles renaming if the compilation fails.  
+To pick what package you want to compile, simply put the name in PACKAGES (seperated by 1 space).
 ```
 @echo off
 
-set deusexpath="<Path to your Deus Ex\System folder>"
-set modname="<Your mod folder's name>"
+set PACKAGES=DeusEx
 
-cd %deusexpath%
-if exist "Deusex.u" (
-	ren "Deusex.u" "Deusex_old.u"
+for %%p in (%PACKAGES%) do (
+    if exist "%%p.u" (
+        if exist "%%p.u.old" (
+            del /q /f "%%p.u.old"
+        )
 
-	echo n | ucc make
+        ren "%%p.u" "%%p.u.old"
+    )
+)
 
-	if exist "Deusex.u" (
-		if exist "..\%modname%\System\Deusex.u" ( del /q /f "..\%modname%\System\Deusex.u" )
+echo n | ucc make
 
-		move /y "Deusex.u" "..\%modname%\System"
-	)
-
-	ren "Deusex_old.u" "Deusex.u"
+for %%p in (%PACKAGES%) do (
+    if not exist "%%p.u" (
+        ren "%%p.u.old" "%%p.u"
+    )
 )
 
 pause
 ```
-- Create a new text file, copy the code above into it, then you must save it as a .bat file.
-- Remember to set the path and name properly before use.
-- **It can be run from anywhere you want as long as the paths are correctly set.**
 
-### 2. Swap script:
-This script renames the Deusex.u file in System, then moves your Deusex.u file from your mod folder to it and back. Useful to let you use UnrealEd with your mod.
-```
-@echo off
-
-set deusexpath="<Path to your Deus Ex\System folder>"
-set modname="<Your mod folder's name>"
-
-cd %deusexpath%
-
-if exist "Deusex_old.u" (
-	if exist "Deusex.u" ( move /y "Deusex.u" "..\%modname%\System" )
-
-	ren "Deusex_old.u" "Deusex.u"
-) else (
-	if exist "Deusex.u" ( ren "Deusex.u" "Deusex_old.u" )
-
-	cd "..\%modname%\System"
-
-	if exist "Deusex.u" ( move /y "Deusex.u" "..\..\System" )
-)
-```
-
-### 3. Visual Studio Code Syntax-Highlighting:
-There are currently two UnrealScript highlighters on VS Code:  
+### 2. Visual Studio Code Syntax-Highlighting:
+I recommend Eliot van Uytfanghe's. It has great coloring, is quite feature complete while still being worked on, and the developer is quite responsive:  
 [Eliot van Uytfanghe's](https://marketplace.visualstudio.com/items?itemName=EliotVU.uc)  
-[Eric Blade's](https://marketplace.visualstudio.com/items?itemName=EricBlade.vscode-unrealscript)  
-Personally I recommend Eliot van Uytfanghe's because it has better coloring overall. However there is a minor problem with error highlighting being forced on, and causes a lot of scripts to have errors when there is none (because workspace is missing folders).
+
 
 ## Helpful Resources
 ### [Caustic Staff's tutorial compilation](https://www.dx-revision.com/dxtutorials/tack/UnrealScript.htm):  
