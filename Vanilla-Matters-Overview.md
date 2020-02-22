@@ -20,7 +20,7 @@
 - **New Augmentation Hotbar** to help managing augmentations easier and more conveniently.
 - Various QoL improvements to the HUD.
 
-### [Missions - SPOILER WARINGS](https://github.com/TheMarkie/VanillaMatters/wiki/VM-Missions)
+### [Missions (SPOILER WARNINGS)](https://github.com/TheMarkie/VanillaMatters/wiki/VM-Missions)
 - Restored Ford Schick's cut dialogues.
 - Added new Skill Points rewards to a few scenarios in the game.
 - Various fixes to mission triggers and flags.
