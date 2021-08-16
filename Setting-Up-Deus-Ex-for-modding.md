@@ -1,5 +1,3 @@
-### This page needs some updates to be suitable with the new Vanilla Matters version, it's still perfectly usable, just tiny bit outdated.
-
 ## Preparation
 [Deus Ex SDK](http://www.moddb.com/games/deus-ex/downloads/sdk-v1112fm)  
 A good text editor like [Visual Studio Code](https://code.visualstudio.com/) (which I use)
