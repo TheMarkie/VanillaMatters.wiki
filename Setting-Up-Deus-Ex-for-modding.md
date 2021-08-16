@@ -53,7 +53,7 @@ I recommend Eliot van Uytfanghe's. It has great coloring, is quite feature compl
 
 ## Helpful Resources
 ### [Caustic Staff's tutorial compilation](https://www.dx-revision.com/dxtutorials/tack/UnrealScript.htm):  
-- Gathered from various deprecated sources, pretty much essential reads to get into mapping.
+- Gathered from various archived sources, pretty much essential reads to get into mapping.
 ### [Unreal Wiki](https://wiki.beyondunreal.com/):  
 - Very useful specifically for coding, since it contains a huge amount of function and class documentations.
 ### [My Discord](https://discord.gg/bsVCvnu):  
