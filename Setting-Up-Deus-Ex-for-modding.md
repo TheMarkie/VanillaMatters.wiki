@@ -6,7 +6,6 @@ A good text editor like [Visual Studio Code](https://code.visualstudio.com/) (wh
 
 ## Installation
 1. Install the Deus Ex SDK. It will also prompt you to install ConEdit, get it just in case.
-- **Skip to Utilities** if you only want to play around with Vanilla Matters codebase.
 2. Open the UnrealEd you just installed. On the rightmost column, select "Classes" from the dropdown menu at the top.
 3. You should now have a look at all the classes, at the bottom of the column is a set of buttons, click "Export All".
 4. The editor should freeze for a little bit, after that you're done. Congratulations, you're now set for modding.
